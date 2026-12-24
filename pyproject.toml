@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dafeiyu-vision-ocr"
+version = "0.1.0"
+description = "识图与 OCR：图片打包成视觉模型请求、尺寸预处理与可选 OCR 的独立实现"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+
+[tool.setuptools]
+py-modules = ["dafeiyu_vision_ocr"]
